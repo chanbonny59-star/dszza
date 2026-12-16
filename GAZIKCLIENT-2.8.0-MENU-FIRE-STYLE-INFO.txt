@@ -1,0 +1,31 @@
+GAZIKCLIENT 2.8.0 — MENU PRAWEGO SHIFT / FIRE-STYLE
+
+Co zmieniono:
+- Przebudowano ekran otwierany PRAWYM SHIFTem: ciemny panel, pomarańczowy akcent,
+  pasek zakładek Moduły / Czat / Interfejs / Waypoints oraz układ lista + szczegóły.
+- Lista zawiera przełączniki dla funkcji, które mają już implementację w tym modzie:
+  FPS, Ping, Współrzędne, Keystrokes, Armor Status, Low Fire, Low Shield, Toggle Sprint.
+- Stan przełączników zapisuje się do configu gazikclient.json.
+- Świat gry pozostaje ostry w tle (bez wymuszania rozmycia).
+- Zaktualizowano GitHub Actions do publikowania artefaktu moda 2.8.0.
+
+Ważne ograniczenie:
+To jest przebudowa menu i obsługi istniejących funkcji, a nie pełny klon Fire Client.
+Zakładki Czat, Interfejs i Waypoints są oznaczone jako niewdrożone. Mod nie ma jeszcze
+implementacji wszystkich modułów widocznych na referencyjnych zrzutach (np. pełny
+scoreboard editor, friend system, waypoint manager, zoom/360 view, shulker preview,
+TNT countdown, macros, voice chat i rozbudowane ustawienia TAB/czatu). Nie są one
+udawane jako działające.
+
+Budowanie:
+1. Wgraj zawartość ZIP do repozytorium GitHub, zachowując folder .github.
+2. Otwórz Actions → Build GazikClient Fabric Mod → Run workflow.
+3. Po sukcesie pobierz artefakt GazikClient-Mod-1.21.4-2.8.0.
+4. Podmień stary GazikClient-Mod.jar w folderze .minecraft/mods.
+5. Uruchom Minecraft 1.21.4 z Fabric i naciśnij Prawy Shift.
+
+Weryfikacja wykonana lokalnie:
+- node --check: src/renderer.js, src/main.js, src/preload.js — bez błędów.
+- Kontrola nawiasów/klamer nowego pliku Java — zgodna.
+- Nie wykonano pełnego kompilowania Gradle ani testu uruchomienia w Minecraft.
+  GitHub Actions musi potwierdzić kompilację; po niej potrzebny jest test w grze.

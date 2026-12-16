@@ -1,0 +1,18 @@
+GAZIKCLIENT 2.8.3 — DODATKOWE MODUŁY HUD
+
+Dodano cztery lokalne moduły w menu Prawy Shift:
+- Biome — nazwa biomu z rejestru Minecraft w pozycji gracza.
+- Kierunek — kierunek patrzenia (NORTH/SOUTH/EAST/WEST).
+- Czas świata — zegar Minecraft wyliczony z ticków dnia.
+- Trwałość przedmiotu — stan wytrzymałości przedmiotu trzymanego w głównej ręce.
+
+Wszystkie przełączniki zapisują się w configu. Moduły HUD są lokalne i nie wymagają API.
+Wersja moda: 2.8.3, Minecraft 1.21.4, Fabric, Java 21.
+
+Build:
+GitHub Actions → Build GazikClient Fabric Mod → Run workflow.
+Pobierz artefakt 2.8.3 i podmień JAR w mods.
+
+Uwaga: źródła zostały zmienione i sprawdzono strukturę nawiasów oraz metadane JSON.
+Nie wykonano kompilacji Gradle ani testu w Minecraft; nie traktuj paczki jako
+potwierdzonego, działającego JAR-a.

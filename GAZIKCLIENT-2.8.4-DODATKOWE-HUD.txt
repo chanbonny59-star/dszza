@@ -1,0 +1,14 @@
+GazikClient 2.8.4 — dodatkowe moduły HUD
+
+NOWE:
+- Prędkość: wyświetla poziomą prędkość poruszania w blokach na sekundę.
+  Pomiar jest odświeżany co około sekundę.
+- Wymiar: pokazuje identyfikator aktualnego wymiaru (np. minecraft:overworld).
+
+Oba moduły można włączać i wyłączać w menu GazikClient (Prawy Shift), w zakładce Moduły.
+Ustawienia zapisują się w configu gazikclient.json.
+
+UWAGA:
+To paczka źródłowa projektu. W tym środowisku nie wykonano kompilacji Gradle
+ani testu w Minecraft 1.21.4. Przed użyciem należy zbudować moda przez Gradle/
+GitHub Actions i sprawdzić go w grze.

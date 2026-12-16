@@ -1,0 +1,13 @@
+GAZIKCLIENT 2.7.4 — POPRAWKA KOMPILACJI RENDERERA
+
+Log GitHub wskazał konkretny błąd:
+GazikCosmeticFeatureRenderer.java:67: cannot find symbol CosmeticSync.
+
+Przyczyna: renderer używał klasy pl.gazikclient.CosmeticSync, ale nie importował jej
+z pakietu nadrzędnego. Dodano:
+import pl.gazikclient.CosmeticSync;
+
+Nie zmieniano logiki renderowania w tej poprawce.
+Po podmianie źródeł uruchom ponownie workflow Build GazikClient Fabric Mod.
+To naprawia symbol wskazany w przesłanym logu; pełna kompilacja nadal wymaga
+weryfikacji przez GitHub Actions.

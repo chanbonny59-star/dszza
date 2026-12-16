@@ -1,0 +1,27 @@
+GazikClient 2.8.5 — przygotowanie obsługi nowszych wersji
+
+Cel wersji:
+- Minecraft Java 1.21.8
+- Minecraft Java 1.21.11
+- Fabric jako pierwszy loader
+
+Co zmieniono:
+- build.gradle przyjmuje parametry mc_version, yarn_version,
+  fabric_loader_version i fabric_api_version.
+- nazwa wynikowego JAR zawiera wersję Minecrafta.
+- fabric.mod.json otrzymuje zakres Minecrafta z parametru kompilacji.
+- GitHub Actions ma formularz uruchomienia kompilacji dla wybranej wersji Fabric.
+
+WAŻNE — status:
+- To jest przygotowanie systemu budowania, NIE potwierdzenie zgodności kodu.
+- Domyślne wartości workflow są przykładową konfiguracją startową dla 1.21.8.
+  Przed uruchomieniem sprawdź dokładne wersje Yarn, Fabric Loader i Fabric API
+  dla wybranego wydania w oficjalnych metadanych Fabric.
+- 1.21.11 wymaga osobnego sprawdzenia zgodności API i prawdopodobnych poprawek kodu.
+- Forge i NeoForge nie są jeszcze zaimplementowane. Nie dodano atrapowych JAR-ów
+  ani fałszywych wpisów loaderów.
+- Nie wykonano kompilacji ani testu w Minecraft w tym środowisku.
+
+Dlaczego osobne porty:
+Zmiany API Minecrafta i renderowania powodują, że sam numer wersji w metadanych
+nie wystarcza. Każdy wariant musi przejść kompilację i test uruchomienia.

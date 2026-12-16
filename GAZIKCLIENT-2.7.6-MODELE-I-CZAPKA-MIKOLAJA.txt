@@ -1,0 +1,23 @@
+GAZIKCLIENT 2.7.6 — MODEL KOSMETYKÓW + CZAPKA MIKOŁAJA
+
+Zmiany:
+- Dodano do Szafki pozycję „Czapka Mikołaja” (ID hat_santa).
+- Renderer Fabric rozpoznaje identyfikatory santa, mikolaj, mikołaj,
+  christmas i xmas.
+- Czapka Mikołaja składa się z białego futrzanego ronda, czerwonej
+  wielopoziomowej korony i białego pompona.
+- Zwykła czapka otrzymała bardziej warstwową geometrię.
+- Peleryna ma poprawioną krawędź i proporcje.
+- Zachowano pozostałe kategorie i funkcje launchera.
+
+Instalacja:
+1. Wgraj zawartość ZIP do repozytorium (zastąp pliki).
+2. Uruchom GitHub Actions i pobierz nowy JAR moda oraz build launchera.
+3. Zainstaluj JAR 2.7.6 w mods i uruchom launcher.
+4. W Szafce wybierz Czapkę Mikołaja i kliknij Załóż.
+
+Uwaga:
+Kod źródłowy został sprawdzony pod kątem unikalności elementów modelu
+i poprawności składni JavaScript. W tym środowisku nie wykonano pełnego
+builda Gradle ani testu renderowania w Minecraft 1.21.4. Nie traktuj
+tej paczki jako przetestowanego gotowego JAR-a.

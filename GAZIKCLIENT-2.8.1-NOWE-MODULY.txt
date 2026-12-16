@@ -1,0 +1,22 @@
+GAZIKCLIENT 2.8.1 — ROZSZERZENIE MODUŁÓW
+
+Nowe działające moduły HUD:
+- CPS: zlicza kliknięcia LMB/RMB w ostatniej sekundzie.
+- Widoczność efektów: pokazuje aktywne efekty mikstur i pozostały czas.
+- Item cooldown: pokazuje procent odnowienia ataku.
+
+Wcześniejsze moduły pozostają:
+FPS, Ping, Współrzędne, Keystrokes, Armor Status, Low Fire, Low Shield, Toggle Sprint.
+
+W menu Prawy Shift przełączniki nowych modułów zapisują się w configu.
+Wszystkie powyższe moduły działają lokalnie; nie wymagają wpisywania adresu serwera ani API.
+
+Nadal wymagają osobnej implementacji: Waypoints z zapisem i grupami, Znajomi i znaczniki
+pozycji, pełny edytor scoreboard/TAB/czatu, shulker preview, TNT countdown, zoom,
+perspektywa 360, gamma, nametags, block outline, makra i voice chat. Nie są one
+w tej paczce oznaczone jako działające.
+
+Build:
+GitHub → Actions → Build GazikClient Fabric Mod → Run workflow.
+Pobierz artefakt GazikClient-Mod-1.21.4-2.8.1.
+Pełna kompilacja Gradle i test w grze nie zostały wykonane w środowisku przygotowania.

@@ -1,0 +1,33 @@
+GAZIKCLIENT 2.7.5 — POPRAWKA BRAKU KOSMETYKÓW
+
+Przyczyna wykryta w poprzedniej wersji:
+- launcher zapisywał wyposażenie tylko w localStorage, gdy użytkownik nie był
+  zalogowany do konta GazikClient;
+- mod Fabric odczytywał wyłącznie profile z lokalnego API;
+- w efekcie mod nie miał danych wyposażenia do narysowania.
+
+Zmiany:
+- dodano POST /v1/local/equipment do lokalnego backendu (localhost);
+- launcher przekazuje wybrany zestaw do lokalnego backendu także bez konta;
+- po wybraniu profilu Minecraft launcher ponownie wysyła zapisany zestaw;
+- GET /v1/player/<nick> zwraca profil lokalny lub profil konta;
+- mod odpyta jawnie nick lokalnego gracza oraz listę graczy;
+- nieudane zapytania API są ponawiane szybciej (10 s zamiast blokady 30 s).
+
+Użycie:
+1. Zbuduj launcher z tej paczki / uruchom go.
+2. W launcherze wybierz dokładnie ten sam nick Minecraft, którego używasz w grze.
+3. Wejdź w Szafka, wybierz kosmetyk i kliknij Załóż.
+4. Uruchom Minecraft przy działającym launcherze.
+5. Upewnij się, że w mods masz JAR GazikClient 2.7.5 z nowym rendererem.
+
+Testy wykonane:
+- node --check dla renderer.js, main.js, preload.js i backend/server.js — OK.
+- test HTTP: zapis lokalnego zestawu i GET /v1/player/<nick> zwracają
+  hat/cape/boots/pet — HTTP 200.
+
+Ograniczenia:
+- To rozwiązuje lokalny przepływ na jednym komputerze. Nie udostępnia lokalnego
+  localhost innym graczom z internetu.
+- Globalna widoczność na innych komputerach wymaga wspólnego serwera HTTPS.
+- Pełny build Gradle i test w Minecraft 1.21.4 nie zostały wykonane tutaj.

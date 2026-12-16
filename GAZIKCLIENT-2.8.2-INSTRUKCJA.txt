@@ -1,0 +1,18 @@
+GAZIKCLIENT 2.8.2 — KOLEJNY ETAP FUNKCJI
+
+Dodane implementacje:
+- Waypoints: przycisk „Zapisz moją pozycję” zapisuje X/Y/Z i wymiar w configu; lista punktów jest widoczna w zakładce Waypoints; HUD pokazuje punkt i odległość. Punkty są lokalne dla tego komputera.
+- Zoom: przełącz moduł Zoom i przytrzymaj C. FOV wraca do poprzedniej wartości po puszczeniu klawisza.
+- Gamma: przełącz Gamma, aby ustawić jasność na maksimum; po wyłączeniu przywracana jest poprzednia wartość.
+- Celownik: prosty pomarańczowy celownik HUD.
+- Poprzednie moduły: FPS, Ping, Współrzędne, Keystrokes, Armor Status, Low Fire, Low Shield, Toggle Sprint, CPS, efekty mikstur i Item Cooldown.
+
+Niezaimplementowane (nie są wystawiane jako działające): pełny TAB/scoreboard, edytor czatu, znajomi online i ich znaczniki, TNT countdown, shulker preview, nametags, makra, voice chat, zaawansowane renderowanie kosmetyków. Wymagają kolejnych osobnych implementacji i/lub usługi sieciowej.
+
+Wymagania:
+- Minecraft Java 1.21.4, Fabric Loader, Java 21.
+- Otwórz GitHub Actions i uruchom workflow Build GazikClient Fabric mod.
+- Pobierz JAR z artefaktu workflow i dopiero wtedy zastąp plik w mods.
+
+UWAGA:
+W tym środowisku nie ma Gradle ani wrappera, dlatego kompilacja Gradle i test w grze nie zostały wykonane. To paczka źródłowa z workflow, nie gotowy/testowany JAR.
